@@ -11,6 +11,9 @@
         <link rel="icon" type="image/png" href="assets/images/favicon.png">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 		<meta property="og:image" content="assets/images/og_ismaelgudino.png">
+        <link rel="alternate" hreflang="es" href="https://ismaelgudino.com/">
+        <link rel="alternate" hreflang="en" href="https://ismaelgudino.com/en/">
+        <link rel="alternate" hreflang="x-default" href="https://ismaelgudino.com/">
         <!-- START: Styles -->
         <!-- Google Fonts -->
         <link href="https://fonts.googleapis.com/css?family=Montserrat:400,500%7cNunito+Sans:400,600,700%7cPT+Serif:400,400i" rel="stylesheet" type="text/css">
@@ -56,6 +59,16 @@
 </script>
     </head>
     <body>
+        <!-- START: Selector de idioma -->
+        <div class="lang-switch" id="lang-switch">
+            <button type="button" class="lang-tab" aria-expanded="false" aria-controls="lang-panel" aria-label="Cambiar idioma / Change language">
+                <span class="lang-on">ES</span><span class="lang-off">/</span><span class="lang-off">EN</span>
+            </button>
+            <div class="lang-panel" id="lang-panel">
+                <a href="en/" hreflang="en" lang="en">Hello! Prefer English? <span>This way &rarr;</span></a>
+            </div>
+        </div>
+        <!-- END: Selector de idioma -->
         <header class="nk-header">
             <!--
         START: Navbar
@@ -732,5 +745,43 @@
         <!-- END: Scripts -->
 		</div>
 				</div>
+        <!-- Selector de idioma -->
+        <script>
+        (function () {
+            var box = document.getElementById('lang-switch');
+            if (!box) return;
+            var tab = box.querySelector('.lang-tab');
+            var link = box.querySelector('.lang-panel a');
+            var KEY = 'langHintDismissed';
+
+            function setOpen(open, auto) {
+                box.classList.toggle('is-open', open);
+                tab.setAttribute('aria-expanded', open);
+                if (!open && !auto) { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
+            }
+
+            tab.addEventListener('click', function (e) {
+                e.stopPropagation();
+                setOpen(!box.classList.contains('is-open'));
+            });
+            document.addEventListener('click', function (e) {
+                if (box.classList.contains('is-open') && !box.contains(e.target)) setOpen(false);
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && box.classList.contains('is-open')) setOpen(false);
+            });
+            link.addEventListener('click', function () {
+                try { localStorage.setItem(KEY, '1'); } catch (e) {}
+            });
+
+            // Si el navegador no está en español, ofrecemos la versión en inglés
+            var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || 'es').toLowerCase();
+            var dismissed = false;
+            try { dismissed = localStorage.getItem(KEY) === '1'; } catch (e) {}
+            if (!dismissed && lang.indexOf('es') !== 0) {
+                setTimeout(function () { setOpen(true, true); }, 1500);
+            }
+        })();
+        </script>
     </body>
 </html>
