@@ -1,38 +1,41 @@
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="es">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>Ismael Gudiño | Graphic Artist</title>
-        <meta name="description" content="Ismael Gudiño - Graphic Artist">
+        <title>Ismael Gudiño | Artista Gráfico</title>
+        <meta name="description" content="Ismael Gudiño - Artista Gráfico">
         <meta name="keywords" content="portfolio, ilustrador, artista gráfico, diseñador, branding">
         <meta name="author" content="gudiño">
-        <link rel="icon" type="image/png" href="../assets/images/favicon.png">
+        <link rel="icon" type="image/png" href="assets/images/favicon.png">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-		<meta property="og:image" content="../assets/images/og_ismaelgudino.png">
+		<meta property="og:image" content="assets/images/og_ismaelgudino.png">
+        <link rel="alternate" hreflang="es" href="https://ismaelgudino.com/">
+        <link rel="alternate" hreflang="en" href="https://ismaelgudino.com/en/">
+        <link rel="alternate" hreflang="x-default" href="https://ismaelgudino.com/">
         <!-- START: Styles -->
         <!-- Google Fonts -->
         <link href="https://fonts.googleapis.com/css?family=Montserrat:400,500%7cNunito+Sans:400,600,700%7cPT+Serif:400,400i" rel="stylesheet" type="text/css">
         <!-- Bootstrap -->
-        <link rel="stylesheet" href="../assets/bower_components/bootstrap/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/bower_components/bootstrap/dist/css/bootstrap.min.css">
         <!-- Font Awesome -->
-        <link rel="stylesheet" href="../assets/bower_components/fontawesome/css/font-awesome.min.css">
+        <link rel="stylesheet" href="assets/bower_components/fontawesome/css/font-awesome.min.css">
         <!-- Stroke 7 -->
-        <link rel="stylesheet" href="../assets/bower_components/pixeden-stroke-7-icon/pe-icon-7-stroke/dist/pe-icon-7-stroke.min.css">
+        <link rel="stylesheet" href="assets/bower_components/pixeden-stroke-7-icon/pe-icon-7-stroke/dist/pe-icon-7-stroke.min.css">
         <!-- Flickity -->
-        <link rel="stylesheet" href="../assets/bower_components/flickity/dist/flickity.min.css">
+        <link rel="stylesheet" href="assets/bower_components/flickity/dist/flickity.min.css">
 		<link rel="stylesheet" 
         <!-- Photoswipe -->
-        <link rel="stylesheet" type="text/css" href="../assets/bower_components/photoswipe/dist/photoswipe.css">
-        <link rel="stylesheet" type="text/css" href="../assets/bower_components/photoswipe/dist/default-skin/default-skin.css">
+        <link rel="stylesheet" type="text/css" href="assets/bower_components/photoswipe/dist/photoswipe.css">
+        <link rel="stylesheet" type="text/css" href="assets/bower_components/photoswipe/dist/default-skin/default-skin.css">
         <!-- Piroll -->
-        <link rel="stylesheet" href="../assets/css/piroll.css">
+        <link rel="stylesheet" href="assets/css/piroll.css">
         <!-- Custom Styles -->
-        <link rel="stylesheet" href="../assets/css/custom.css">
+        <link rel="stylesheet" href="assets/css/custom.css">
         <!-- END: Styles -->
         <!-- jQuery -->
-        <script src="../assets/bower_components/jquery/dist/jquery.min.js"></script>
+        <script src="assets/bower_components/jquery/dist/jquery.min.js"></script>
 
 		<style>
             .nk-carousel-3 .flickity-slider>div
@@ -56,6 +59,16 @@
 </script>
     </head>
     <body>
+        <!-- START: Selector de idioma -->
+        <div class="lang-switch" id="lang-switch">
+            <button type="button" class="lang-tab" aria-expanded="false" aria-controls="lang-panel" aria-label="Cambiar idioma / Change language">
+                <span class="lang-on">ES</span><span class="lang-off">/</span><span class="lang-off">EN</span>
+            </button>
+            <div class="lang-panel" id="lang-panel">
+                <a href="en/" hreflang="en" lang="en">Hello! Prefer English? <span>This way &rarr;</span></a>
+            </div>
+        </div>
+        <!-- END: Selector de idioma -->
         <header class="nk-header">
             <!--
         START: Navbar
@@ -73,7 +86,7 @@
                 <div class="container">
                     <div class="nk-nav-table">
                         <a href="index.html" class="nk-nav-logo">
-                            <img src="../assets/images/logo.svg" alt="" width="160">
+                            <img src="assets/images/logo.svg" alt="" width="160">
                         </a>
                         <ul class="nk-nav nk-nav-right nk-nav-icons">
                             <li class="single-icon">
@@ -105,7 +118,7 @@
                         <div class="nk-nav-header">
                             <div class="nk-nav-logo">
                                 <a href="index.html" class="nk-nav-logo">
-                                    <img src="../assets/images/logo-light.svg" alt="" width="31">
+                                    <img src="assets/images/logo-light.svg" alt="" width="31">
                                 </a>
                             </div>
                             <div class="nk-nav-close nk-navbar-full-toggle">
@@ -127,13 +140,13 @@
                                             <a href="ismael.html"> Ismael </a>
                                         </li>
                                         <li>
-                                            <a href="works.html"> Works </a>
+                                            <a href="works.html"> Trabajos </a>
                                         </li>
                                         <li>
-                                            <a href="services.html"> Services </a>
+                                            <a href="services.html"> Servicios </a>
                                         </li>
                                         <li>
-                                            <a href="contact.html"> Contact </a>
+                                            <a href="contact.html"> Contacto </a>
                                         </li>
                                         <li>
                                             <a href="https://bygudino.com/" target="_blank"> Shop </a>
@@ -163,7 +176,7 @@
             <div class="nk-carousel-3 nk-carousel-no-margin nk-carousel-all-visible nk-carousel-arrows text-white text-center" data-size="1" data-autoplay="4000" data-arrows="true">
                 <div class="nk-carousel-inner">
                     <div>
-                        <div style="background-image: url('../assets/images/homeslide4.jpg');">
+                        <div style="background-image: url('assets/images/homeslide4.jpg');">
                             <div class="nk-vertical-center">
                                 <div>
 									<div class="nk-gap-1"></div>
@@ -188,7 +201,7 @@
                         </div>
                     </div>
 					 <div>
-                        <div style="background-image: url('../assets/images/homeslide5.jpg');">
+                        <div style="background-image: url('assets/images/homeslide5.jpg');">
                             <div class="nk-vertical-center">
                                 <div>
 									<div class="nk-gap-1"></div>
@@ -213,7 +226,7 @@
                         </div>
                     </div>
 					 <div>
-                        <div style="background-image: url('../assets/images/homeslide1.jpg');">
+                        <div style="background-image: url('assets/images/homeslide1.jpg');">
                             <div class="nk-vertical-center">
                                 <div>
 									<div class="nk-gap-1"></div>
@@ -232,14 +245,14 @@
 									<div class="nk-gap-1"></div>
                                     <div class="nk-gap-1"></div>
 									<div class="nk-gap-1"></div>
-                                    <a href="services.html" class="nk-btn nk-btn-long">My Services</a>
-									<a href="https://api.whatsapp.com/send?phone=+5493874864289&text=Hi%20Ismael%20I%20want%20to%20work%20on%20my%20brand%20with%20you!" target="_blank" class="nk-btn nk-btn-long">Let's Talk</a>
+                                    <a href="services.html" class="nk-btn nk-btn-long">Mis Servicios</a>
+									<a href="https://api.whatsapp.com/send?phone=+5493874864289&text=Hola%20Ismael%20quiero%20trabajar%20mi%20marca%20contigo!" target="_blank" class="nk-btn nk-btn-long">Hablemos</a>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div>
-                        <div style="background-image: url('../assets/images/homeslide2.jpg');">
+                        <div style="background-image: url('assets/images/homeslide2.jpg');">
                             <div class="nk-vertical-center">
                                 <div>
 									<div class="nk-gap-1"></div>
@@ -258,13 +271,13 @@
 									<div class="nk-gap-1"></div>
                                     <div class="nk-gap-1"></div>
 									<div class="nk-gap-1"></div>
-									<a href="https://www.instagram.com/gudinauta/" target="_blank" class="nk-btn nk-btn-long">Discover my posts</a>
+									<a href="https://www.instagram.com/gudinauta/" target="_blank" class="nk-btn nk-btn-long">Descubre mis post</a>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div>
-                        <div style="background-image: url('../assets/images/homeslide3.jpg');">
+                        <div style="background-image: url('assets/images/homeslide3.jpg');">
                             <div class="nk-vertical-center">
                               <div>
 									<div class="nk-gap-1"></div>
@@ -283,7 +296,7 @@
 									<div class="nk-gap-1"></div>
                                     <div class="nk-gap-1"></div>
 									<div class="nk-gap-1"></div>
-                                  <a href="kodochi.html" class="nk-btn nk-btn-long">See more of KODOCHI™</a>
+                                  <a href="kodochi.html" class="nk-btn nk-btn-long">Ver más de KODOCHI™</a>
                                 </div>
                             </div>
                         </div>
@@ -303,20 +316,20 @@
                 <div class="row">
                     <div class="col-lg-8 offset-lg-2 text-center">
                         <div class="nk-gap-5 mnt-4"></div>
-                        <h2 class="display-4">Works</h2>
+                        <h2 class="display-4">Trabajos</h2>
                         <div class="nk-gap mnt-5"></div>
-                        <p class="lead mb-30 pl-50 pr-50">I inspire to transform. I create to move. Here is a bridge between art, identity, and heart.</p>
+                        <p class="lead mb-30 pl-50 pr-50">Inspiro para transformar. Creo para emocionar. Aquí hay un puente entre arte, identidad y corazón.</p>
                     </div>
                 </div>
             </div>
             <!-- END: Digital. Modern. Creative -->
                 <!-- START: Filter -->
                 <ul class="nk-isotope-filter nk-isotope-filter-active">
-                    <li class="active" data-filter="*">ALL</li>
-                    <li data-filter="Illustration">ILLUSTRATION</li>
-					<li data-filter="Brand">BRAND WORK</li>
+                    <li class="active" data-filter="*">TODO</li>
+                    <li data-filter="Illustration">ILUSTRACIÓN</li>
+					<li data-filter="Brand">TRABAJO CON MARCAS</li>
 					<!--<li data-filter="Branding">BRANDING</li>
-					<li data-filter="Design">DESIGN</li>--> 
+					<li data-filter="Design">DISEÑO</li>--> 
                 </ul>
                 <!-- END: Filter -->
                 <div class="nk-portfolio-list nk-isotope nk-isotope-4-cols">
@@ -324,12 +337,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-01-street-walking.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-1-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-1-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
                                     <h2 class="portfolio-item-title h3">Street Walking</h2>
-                                    <div class="portfolio-item-category">Brand Intervention</div>
+                                    <div class="portfolio-item-category">Intervención de Marca</div>
                                 </div>
                             </div>
                         </div>
@@ -338,11 +351,11 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-02-latas-puna.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-2-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-2-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
-                                    <h2 class="portfolio-item-title h3">PUNA Cans</h2>
+                                    <h2 class="portfolio-item-title h3">Latas PUNA</h2>
                                     <div class="portfolio-item-category">Packaging</div>
                                 </div>
                             </div>
@@ -352,12 +365,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-03-botellas-de-arte.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-10-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-10-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
-                                    <h2 class="portfolio-item-title h3">Art Bottles</h2>
-                                    <div class="portfolio-item-category">Brand Intervention</div>
+                                    <h2 class="portfolio-item-title h3">Botellas de Arte</h2>
+                                    <div class="portfolio-item-category">Intervención de marca</div>
                                 </div>
                             </div>
                         </div>
@@ -366,7 +379,7 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-04-absolut-box.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-3-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-3-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
@@ -380,12 +393,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-13-packaging.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-8-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-8-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
                                     <h2 class="portfolio-item-title h3">PACKAGING</h2>
-                                    <div class="portfolio-item-category">Design</div>
+                                    <div class="portfolio-item-category">Diseño</div>
                                 </div>
                             </div>
 					   </div>
@@ -394,12 +407,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-05-arte-pared.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-5-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-5-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
-                                    <h2 class="portfolio-item-title h3">WALL Art</h2>
-                                    <div class="portfolio-item-category">Illustration</div>
+                                    <h2 class="portfolio-item-title h3">Arte PARED</h2>
+                                    <div class="portfolio-item-category">Ilustración</div>
                                 </div>
                             </div>
                         </div>
@@ -409,12 +422,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-07-Humahuatizate.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-9-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-9-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
                                     <h2 class="portfolio-item-title h3">Humahuátizate</h2>
-                                    <div class="portfolio-item-category">Humahúa Drop</div>
+                                    <div class="portfolio-item-category">Drop Humahúa</div>
                                 </div>
                             </div>
                         </div>
@@ -423,12 +436,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-06-ilustracion-editorial.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-6-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-6-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
-                                    <h2 class="portfolio-item-title h3">Editorial Illustration</h2>
-                                    <div class="portfolio-item-category">Illustration</div>
+                                    <h2 class="portfolio-item-title h3">Ilustración Editorial</h2>
+                                    <div class="portfolio-item-category">Ilustracíon</div>
                                 </div>
                             </div>
                         </div>
@@ -438,12 +451,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-14-logotheque.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-4-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-4-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
                                     <h2 class="portfolio-item-title h3">LOGOTHEQUE</h2>
-                                    <div class="portfolio-item-category">Design</div>
+                                    <div class="portfolio-item-category">Diseño</div>
                                 </div>
                             </div>
 						</div>
@@ -452,12 +465,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-08-botanica-andina.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-7-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-7-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
-                                    <h2 class="portfolio-item-title h3">Andean Botany</h2>
-                                    <div class="portfolio-item-category">Illustration</div>
+                                    <h2 class="portfolio-item-title h3">Botánica Andina</h2>
+                                    <div class="portfolio-item-category">Ilustración</div>
                                 </div>
                             </div>
                         </div>
@@ -468,12 +481,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-09-frases.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-11-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-11-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
-                                    <h2 class="portfolio-item-title h3">Illustrated Quotes</h2>
-                                    <div class="portfolio-item-category">Instagram Quotes</div>
+                                    <h2 class="portfolio-item-title h3">Frases Ilustradas </h2>
+                                    <div class="portfolio-item-category">Frases para Instagram</div>
                                 </div>
                             </div>
                         </div>
@@ -483,12 +496,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-10-branding.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-12-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-12-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
-                                    <h2 class="portfolio-item-title h3">More than logos</h2>
-                                    <div class="portfolio-item-category">Assorted Branding</div>
+                                    <h2 class="portfolio-item-title h3">Más que logos</h2>
+                                    <div class="portfolio-item-category">Branding Variado</div>
                                 </div>
                             </div>
                         </div>
@@ -498,12 +511,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-11-murales.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-13-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-13-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
-                                    <h2 class="portfolio-item-title h3">Murals</h2>
-                                    <div class="portfolio-item-category">Assorted Murals</div>
+                                    <h2 class="portfolio-item-title h3">Murales</h2>
+                                    <div class="portfolio-item-category">Murales varios</div>
                                 </div>
                             </div>
                         </div>
@@ -513,12 +526,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="work-12-zito.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-14-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-14-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
                                     <h2 class="portfolio-item-title h3">ZITO™</h2>
-                                    <div class="portfolio-item-category">Mobile Stickers</div>
+                                    <div class="portfolio-item-category">Stickers para movil</div>
                                 </div>
                             </div>
                         </div>
@@ -528,12 +541,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="kodochi.html" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-15-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-15-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
                                     <h2 class="portfolio-item-title h3">KODOCHI™</h2>
-                                    <div class="portfolio-item-category">Character Factory</div>
+                                    <div class="portfolio-item-category">Fábrica de personajes</div>
                                 </div>
                             </div>
                         </div>
@@ -543,12 +556,12 @@
                         <div class="nk-portfolio-item nk-portfolio-item-info-style-1 nk-portfolio-item-square">
                             <a href="#" class="nk-portfolio-item-link"></a>
                             <div class="nk-portfolio-item-image">
-                              <div style="background-image: url('../assets/images/portfolio-16-sm.jpg');"></div>
+                              <div style="background-image: url('assets/images/portfolio-16-sm.jpg');"></div>
                             </div>
                             <div class="nk-portfolio-item-info nk-portfolio-item-info-center text-center">
                                 <div>
-                                    <h2 class="portfolio-item-title h3">YOUR BRAND</h2>
-                                    <div class="portfolio-item-category">could be here</div>
+                                    <h2 class="portfolio-item-title h3">TU MARCA</h2>
+                                    <div class="portfolio-item-category">podría estar aqui</div>
                                 </div>
                             </div>
                         </div>
@@ -562,7 +575,7 @@
 		<!-- BOTÓN MAS TRABAJOS
                 <div class="align-center"> 
 				  <p>&nbsp;</p>
-				  <p> <a href="works.html" class="nk-btn nk-btn-long">View more Works</a></p>
+				  <p> <a href="works.html" class="nk-btn nk-btn-long">Ver más Trabajos</a></p>
 				</div>-->
 		
 		
@@ -571,67 +584,67 @@
            <!-- <div class="container">
 				<div>
 					<h5 class="text-center">&nbsp;</h5>
-					<h5 class="text-center"><a href="works.html" class="nk-btn nk-btn-long">View more Works</a></h5>
+					<h5 class="text-center"><a href="works.html" class="nk-btn nk-btn-long">Ver más Trabajos</a></h5>
  <h5 class="text-center">&nbsp;</h5>-->
 					
 <div class="nk-gap-5 mnb-12"></div>				
-<h5 class="text-center">Brands that trust my work</h5>
+<h5 class="text-center">Marcas que confían en mi trabajo</h5>
 </div>	
                 <div class="nk-carousel-2 nk-carousel-x4 nk-carousel-no-margin" data-size="4" data-autoplay="3500" >
                     <div class="nk-carousel-inner">
                         <div>
                             <div>
                                 <div class="nk-box-1">
-                                    <img src="../assets/images/partner-logo-1-dark.png" alt="" class="nk-img-fit">
+                                    <img src="assets/images/partner-logo-1-dark.png" alt="" class="nk-img-fit">
                                 </div>
                             </div>
                         </div>
                         <div>
                             <div>
                                 <div class="nk-box-1">
-                                    <img src="../assets/images/partner-logo-2-dark.png" alt="" class="nk-img-fit">
+                                    <img src="assets/images/partner-logo-2-dark.png" alt="" class="nk-img-fit">
                                 </div>
                             </div>
                         </div>
                         <div>
                             <div>
                                 <div class="nk-box-1"> 
-									<img src="../assets/images/partner-logo-3-dark.png" alt="" class="nk-img-fit">
+									<img src="assets/images/partner-logo-3-dark.png" alt="" class="nk-img-fit">
                                 </div>
                             </div>
                         </div>
                         <div>
                             <div>
                                 <div class="nk-box-1">
-									<img src="../assets/images/partner-logo-4-dark.png" alt="" class="nk-img-fit">
+									<img src="assets/images/partner-logo-4-dark.png" alt="" class="nk-img-fit">
                                 </div>
                             </div>
                         </div>
                         <div>
                             <div>
                                 <div class="nk-box-1">
-                                    <img src="../assets/images/partner-logo-5-dark.png" alt="" class="nk-img-fit">
+                                    <img src="assets/images/partner-logo-5-dark.png" alt="" class="nk-img-fit">
                                 </div>
                             </div>
                         </div>
                         <div>
                             <div>
                                 <div class="nk-box-1">
-                                    <img src="../assets/images/partner-logo-6-dark.png" alt="" class="nk-img-fit">
+                                    <img src="assets/images/partner-logo-6-dark.png" alt="" class="nk-img-fit">
                                 </div>
                             </div>
                         </div>
                         <div>
                             <div>
                                 <div class="nk-box-1">
-                                    <img src="../assets/images/partner-logo-7-dark.png" alt="" class="nk-img-fit">
+                                    <img src="assets/images/partner-logo-7-dark.png" alt="" class="nk-img-fit">
                                 </div>
                             </div>
                         </div>
                         <div>
                             <div>
                                 <div class="nk-box-1">
-                                   <img src="../assets/images/partner-logo-8-dark.png" alt="" class="nk-img-fit">
+                                   <img src="assets/images/partner-logo-8-dark.png" alt="" class="nk-img-fit">
                                 </div>
                             </div>
                         </div>
@@ -645,12 +658,12 @@
                 <div class="container">
                     <div class="row">
                         <div class="col-lg-8 offset-lg-2">
-                            <h2>Shall We Work Together?</h2>
+                            <h2>¿Trabajamos Juntos?</h2>
                             <div class="nk-gap-1 mnt-15"></div>
-                            <p>Tell me what you dream of or need, and let's work together to turn it into something unique.</p>
+                            <p>Contame qué soñás o necesitás, y trabajemos juntos para transformarlo en algo único.</p>
                             <div class="nk-gap mnt-9"></div>
-                            <a href="services.html" class="nk-btn nk-btn-long">View Services</a>
-							<a href="https://api.whatsapp.com/send?phone=+5493874864289&text=Hi%20Ismael%20I%20want%20to%20work%20on%20my%20brand%20with%20you!" target="_blank" class="nk-btn nk-btn-long">Let's Talk</a>
+                            <a href="services.html" class="nk-btn nk-btn-long">Ver Servicios</a>
+							<a href="https://api.whatsapp.com/send?phone=+5493874864289&text=Hola%20Ismael%20quiero%20trabajar%20mi%20marca%20contigo!" target="_blank" class="nk-btn nk-btn-long">Hablemos</a>
                         </div>
                     </div>
                 </div>
@@ -665,10 +678,10 @@
                     <div class="row vertical-gap">
                         <div class="col-lg-5">
                             
-                            <p class="mb-0">&copy; 2026 Ismael Gudiño. All rights reserved. <br>
-                          Designed by Studio GUDIÑO™</p>
+                            <p class="mb-0">&copy; 2026 Ismael Gudiño. Todos los derechos reservados. <br>
+                          Diseñado por Studio GUDIÑO™</p>
 							<a href="index.html" class="nk-nav-logo">
-                            <img src="../assets/images/logow.svg" alt="" width="150">
+                            <img src="assets/images/logow.svg" alt="" width="150">
                         </a>
                         </div>
                         <div class="col-lg-3">
@@ -693,44 +706,82 @@
         
         <!-- START: Scripts -->
         <!-- GSAP -->
-        <script src="../assets/bower_components/gsap/src/minified/TweenMax.min.js"></script>
-        <script src="../assets/bower_components/gsap/src/minified/plugins/ScrollToPlugin.min.js"></script>
+        <script src="assets/bower_components/gsap/src/minified/TweenMax.min.js"></script>
+        <script src="assets/bower_components/gsap/src/minified/plugins/ScrollToPlugin.min.js"></script>
         <!-- Bootstrap -->
-        <script src="../assets/bower_components/tether/dist/js/tether.min.js"></script>
-        <script src="../assets/bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
+        <script src="assets/bower_components/tether/dist/js/tether.min.js"></script>
+        <script src="assets/bower_components/bootstrap/dist/js/bootstrap.min.js"></script>
         <!-- nK Share -->
-        <script src="../assets/plugins/nk-share/nk-share.js"></script>
+        <script src="assets/plugins/nk-share/nk-share.js"></script>
         <!-- Sticky Kit -->
-        <script src="../assets/bower_components/sticky-kit/dist/sticky-kit.min.js"></script>
+        <script src="assets/bower_components/sticky-kit/dist/sticky-kit.min.js"></script>
         <!-- Jarallax -->
-        <script src="../assets/bower_components/jarallax/dist/jarallax.min.js"></script>
-        <script src="../assets/bower_components/jarallax/dist/jarallax-video.min.js"></script>
+        <script src="assets/bower_components/jarallax/dist/jarallax.min.js"></script>
+        <script src="assets/bower_components/jarallax/dist/jarallax-video.min.js"></script>
         <!-- Flickity -->
-        <script src="../assets/bower_components/flickity/dist/flickity.pkgd.min.js"></script>
+        <script src="assets/bower_components/flickity/dist/flickity.pkgd.min.js"></script>
         <!-- Isotope -->
-        <script src="../assets/bower_components/isotope/dist/isotope.pkgd.min.js"></script>
+        <script src="assets/bower_components/isotope/dist/isotope.pkgd.min.js"></script>
         <!-- Photoswipe -->
-        <script src="../assets/bower_components/photoswipe/dist/photoswipe.min.js"></script>
-        <script src="../assets/bower_components/photoswipe/dist/photoswipe-ui-default.min.js"></script>
+        <script src="assets/bower_components/photoswipe/dist/photoswipe.min.js"></script>
+        <script src="assets/bower_components/photoswipe/dist/photoswipe-ui-default.min.js"></script>
         <!-- Jquery Form -->
-        <script src="../assets/bower_components/jquery-form/dist/jquery.form.min.js"></script>
+        <script src="assets/bower_components/jquery-form/dist/jquery.form.min.js"></script>
         <!-- Jquery Validation -->
-        <script src="../assets/bower_components/jquery-validation/dist/jquery.validate.min.js"></script>
+        <script src="assets/bower_components/jquery-validation/dist/jquery.validate.min.js"></script>
         <!-- Hammer.js -->
-        <script src="../assets/bower_components/hammer.js/hammer.min.js"></script>
+        <script src="assets/bower_components/hammer.js/hammer.min.js"></script>
         <!-- Social Likes -->
-        <script src="../assets/bower_components/social-likes/dist/social-likes.min.js"></script>
+        <script src="assets/bower_components/social-likes/dist/social-likes.min.js"></script>
         <!-- NanoSroller -->
-        <script src="../assets/bower_components/nanoscroller/bin/javascripts/jquery.nanoscroller.min.js"></script>
+        <script src="assets/bower_components/nanoscroller/bin/javascripts/jquery.nanoscroller.min.js"></script>
         <!-- Keymaster -->
-        <script src="../assets/bower_components/keymaster/keymaster.js"></script>
+        <script src="assets/bower_components/keymaster/keymaster.js"></script>
         <!-- Piroll -->
-        <script src="../assets/js/piroll.min.js"></script>
-        <script src="../assets/js/piroll-init.js"></script>
+        <script src="assets/js/piroll.min.js"></script>
+        <script src="assets/js/piroll-init.js"></script>
         <!-- Demo -->
-        <script src="../assets/js/demo.js"></script>
+        <script src="assets/js/demo.js"></script>
         <!-- END: Scripts -->
 		</div>
 				</div>
+        <!-- Selector de idioma -->
+        <script>
+        (function () {
+            var box = document.getElementById('lang-switch');
+            if (!box) return;
+            var tab = box.querySelector('.lang-tab');
+            var link = box.querySelector('.lang-panel a');
+            var KEY = 'langHintDismissed';
+
+            function setOpen(open, auto) {
+                box.classList.toggle('is-open', open);
+                tab.setAttribute('aria-expanded', open);
+                if (!open && !auto) { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
+            }
+
+            tab.addEventListener('click', function (e) {
+                e.stopPropagation();
+                setOpen(!box.classList.contains('is-open'));
+            });
+            document.addEventListener('click', function (e) {
+                if (box.classList.contains('is-open') && !box.contains(e.target)) setOpen(false);
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && box.classList.contains('is-open')) setOpen(false);
+            });
+            link.addEventListener('click', function () {
+                try { localStorage.setItem(KEY, '1'); } catch (e) {}
+            });
+
+            // Si el navegador no está en español, ofrecemos la versión en inglés
+            var lang = ((navigator.languages && navigator.languages[0]) || navigator.language || 'es').toLowerCase();
+            var dismissed = false;
+            try { dismissed = localStorage.getItem(KEY) === '1'; } catch (e) {}
+            if (!dismissed && lang.indexOf('es') !== 0) {
+                setTimeout(function () { setOpen(true, true); }, 1500);
+            }
+        })();
+        </script>
     </body>
 </html>
