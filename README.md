@@ -1,1 +1,1 @@
-es mi web y portfolio personal
+my portfolio personal
